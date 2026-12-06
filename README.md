@@ -4,12 +4,9 @@
 **Screenshots:** (add 2-3 images here, e.g. `![chat](shot1.png)`)
 
 ## Members and contribution
-| Name | SAP ID | What they did |
-|---|---|---|
-| Parv Khare | 590027984 | (e.g. WebRTC connection + mesh) |
-| Member 2 | | (e.g. UI and styling) |
-| Member 3 | | (e.g. file transfer) |
-| Member 4 | | (e.g. history sync + README) |
+| Name | SAP ID 
+| Parv Khare | 590027984
+
 
 ## What it does
 A group study room where messages and files go directly between devices over WebRTC. Nothing is stored on a server.
