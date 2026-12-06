@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusRoom: peer-to-peer study chat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="join" class="screen">
+  <h1>CampusRoom</h1>
+  <p class="lead">A study room that lives only on your devices. Messages and files go straight from phone to phone. No server stores them.</p>
+  <label>Your name <input id="name" maxlength="20" placeholder="e.g. Parv" autocomplete="nickname"></label>
+  <label>Room code <input id="code" maxlength="20" placeholder="e.g. dsa-night" autocapitalize="none"></label>
+  <button id="go">Enter room</button>
+  <p class="hint">New code = new room. Share the same code with friends to join it.</p>
+</main>
+
+<section id="room" class="screen hidden">
+  <header>
+    <div><strong id="roomName"></strong><span id="status" class="status">connecting</span></div>
+    <div class="actions"><button id="share" class="ghost">Invite</button><button id="leave" class="ghost">Leave</button></div>
+  </header>
+  <div id="peers" class="peers"></div>
+  <ol id="list" aria-live="polite"></ol>
+  <form id="composer" onsubmit="return false">
+    <button type="button" id="attach" class="ghost" aria-label="Send a file">+</button>
+    <input type="file" id="file" hidden>
+    <input id="text" placeholder="Write a message" autocomplete="off">
+    <button id="send">Send</button>
+  </form>
+</section>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
